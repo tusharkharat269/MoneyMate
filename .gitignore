@@ -67,5 +67,6 @@ Thumbs.db
 notebooks/
 notebooks
 
-
-
+data
+data/
+.data
