@@ -11,7 +11,6 @@ engine = create_async_engine(
     echo=False,
     pool_pre_ping=True,
 )
-
 AsyncSessionLocal = async_sessionmaker(
     engine,
     class_=AsyncSession,
