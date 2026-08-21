@@ -60,7 +60,7 @@ class Settings(BaseSettings):
     # ---------------- OpenRouter LLM ----------------
     OPENROUTER_BASE_URL: str = "https://openrouter.ai/api/v1"
     OPENROUTER_API_KEY: str
-    LLM_MODEL: str = "arcee-ai/trinity-large-preview:free"
+    LLM_MODEL: str = "stealth/ox-alpha"
     LLM_TEMPERATURE: float = 0.3
 
 

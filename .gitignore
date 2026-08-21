@@ -23,6 +23,8 @@ venv.bak/
 .pyenv/
 .conda/
 pip-wheel-metadata/
+frontend/.env
+backend/.env
 
 # --- Distribution / Packaging ---
 build/
@@ -70,3 +72,9 @@ notebooks
 data
 data/
 .data
+
+
+frontend/node_modules
+frontend/dist
+frontend/dist-ssr
+frontend/.local
